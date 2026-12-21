@@ -83,43 +83,6 @@ I enjoy transforming raw data into meaningful insights and continuously improvin
 
 ---
 
-### Featured Projects
-
-**01. University Tracer Study Dashboard**
-
-Data analytics and visualization project for monitoring alumni employment outcomes at Universitas Mercu Buana.
-
-- Processed, cleaned, and validated 5,000+ alumni records.
-- Consolidated data to support alumni employment analysis.
-- Developed interactive dashboards and visualizations.
-- Supported reporting and accreditation needs across 20+ study programs.
-
-`Python` `Pandas` `Google Sheets` `Apps Script` `Chart.js` `Looker Studio`
-
-**02. Alumni Career Pattern Clustering**
-
-Machine Learning project to identify and analyze alumni career patterns using unsupervised learning.
-
-- Applied K-Means clustering to identify career segments.
-- Compared K-Means with Hierarchical Clustering and DBSCAN.
-- Analyzed employment waiting periods, income, job alignment, and company scale.
-- Evaluated clustering performance using Silhouette Score and Davies-Bouldin Index.
-
-`Python` `Pandas` `Scikit-learn` `Google Colab`
-
-**03. Online Tryout Web Application**
-
-A web-based examination platform developed during a Laravel Full-Stack Developer internship.
-
-- Developed an online examination system.
-- Implemented question bank management and automatic scoring.
-- Built administrative dashboard functionality.
-- Integrated application features with a MySQL database.
-
-`PHP` `Laravel` `MySQL` `JavaScript` `HTML` `CSS`
-
----
-
 ### Experience
 
 **Data Analyst Intern**
@@ -156,15 +119,6 @@ PT Winnicode Garuda Teknologi | March 2025 – June 2025
 - Data warehousing
 - SQL optimization
 - Analytical database technologies
-
----
-
-### GitHub Statistics
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=antoniopst&show_icons=true&hide_border=true&theme=default&rank_icon=github" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=antoniopst&layout=compact&hide_border=true&theme=default" />
-</p>
 
 ---
 
