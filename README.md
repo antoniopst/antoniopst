@@ -50,10 +50,11 @@ I enjoy transforming raw data into meaningful insights and continuously improvin
 
 ### Tech Stack & Tools
 
-**Programming Languages**
+**Programming Languages & Query Languages**
 
 <p>
   <img src="https://skillicons.dev/icons?i=python,php,js,html,css" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white" />
 </p>
 
 **Data Analytics & Visualization**
@@ -68,7 +69,7 @@ I enjoy transforming raw data into meaningful insights and continuously improvin
   <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" />
 </p>
 
-**Database & Development**
+**Database & Development Tools**
 
 <p>
   <img src="https://skillicons.dev/icons?i=mysql,postgres,laravel,git,github,vscode" />
@@ -78,9 +79,7 @@ I enjoy transforming raw data into meaningful insights and continuously improvin
 
 - Google Colab & Jupyter Notebook
 - Google Apps Script
-- Microsoft Excel & Google Sheets
 - Trello
-
 ---
 
 ### Experience
